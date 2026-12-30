@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111e19">
+  <title>Играешь в покер? Играй в лучшем покер-руме.</title>
+  <style>
+    :root{color-scheme:dark;--bg:#111e19;--ink:#f1ebd9;--muted:#b9c1b4;--gold:#e9c482;--line:#ffffff1e;--felt:#203b30;--serif:Georgia,'Times New Roman',serif;--sans:Arial,Helvetica,sans-serif}
+    *{box-sizing:border-box}html{min-width:280px}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit}::selection{background:var(--gold);color:var(--bg)}
+    .page{position:relative;isolation:isolate;min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:clamp(18px,4.6vw,76px);overflow:hidden}
+    .page::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 83% 24%,#30483a 0,transparent 51%),radial-gradient(ellipse at 4% 100%,#0b1512 0,transparent 54%)}
+    .frame{position:relative;width:min(100%,1320px);min-height:650px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:stretch;border:1px solid #b6a07b38;border-radius:5px;background:#15241f;box-shadow:0 28px 100px #0005;overflow:hidden}
+    .frame::before,.frame::after{content:"";position:absolute;width:18px;height:18px;z-index:3;pointer-events:none;border-color:#e9c4828c;border-style:solid}.frame::before{top:10px;left:10px;border-width:1px 0 0 1px}.frame::after{bottom:10px;right:10px;border-width:0 1px 1px 0}
+    .content{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:center;padding:clamp(42px,5.5vw,84px) clamp(30px,5vw,78px);padding-right:clamp(24px,3.2vw,48px)}
+    .ornament{display:flex;align-items:center;gap:11px;margin-bottom:clamp(25px,3.1vw,42px);color:var(--gold);width:112px}.ornament::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,#e9c482a6,#e9c48200)}.ornament svg{width:22px;height:24px;display:block}
+    h1{font-family:var(--serif);font-size:clamp(40px,4.6vw,72px);font-weight:400;line-height:.99;letter-spacing:-.054em;margin:0;max-width:11em;text-wrap:balance}h1 .question{display:block;margin-bottom:.18em;color:var(--ink)}h1 .answer{display:block;color:var(--gold)}
+    .intro{margin:clamp(23px,2.4vw,35px) 0 0;max-width:430px;color:var(--muted);font-size:clamp(16px,1.3vw,19px);line-height:1.55;letter-spacing:.005em;text-wrap:pretty}
+    .features{list-style:none;padding:0;margin:clamp(24px,3vw,39px) 0 0;border-top:1px solid var(--line);max-width:460px}.features li{display:flex;align-items:center;gap:13px;padding:14px 0;border-bottom:1px solid var(--line);font-size:clamp(14px,1.2vw,17px);line-height:1.35;font-weight:600}.features svg{flex:0 0 19px;width:19px;height:19px;color:var(--gold);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;fill:none}
+    .cta{display:flex;align-items:center;justify-content:space-between;gap:24px;width:min(100%,460px);min-height:66px;margin-top:clamp(24px,3vw,38px);padding:17px 24px;text-decoration:none;background:var(--gold);color:#17231c;border:1px solid #f4d8a3;border-radius:3px;font-size:20px;font-weight:800;letter-spacing:.005em;box-shadow:0 5px 0 #8f7548,0 12px 30px #0003;transition:background .2s,transform .2s,box-shadow .2s;touch-action:manipulation}.cta svg{width:25px;height:25px;flex:none;transition:transform .2s}.cta:focus-visible{outline:3px solid #fff;outline-offset:5px}.cta:active{transform:translateY(4px);box-shadow:0 1px 0 #8f7548,0 4px 14px #0003}@media(hover:hover){.cta:hover{background:#f5d9a3;transform:translateY(-2px);box-shadow:0 7px 0 #8f7548,0 15px 36px #0004}.cta:hover svg{transform:translateX(4px)}}
+    .art{position:relative;min-width:0;min-height:100%;overflow:hidden;background:#1c3329;isolation:isolate;border-left:1px solid #c6b18b21}.art>svg{display:block;position:absolute;width:100%;height:100%;inset:0;object-fit:cover}.art::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 75px #0b18137d;background:linear-gradient(90deg,#15241f35,transparent 20%)}
+    @media(min-width:1050px) and (min-height:780px){.frame{min-height:min(810px,calc(100svh - 112px))}}
+    @media(max-width:900px){.frame{min-height:580px;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}.content{padding:40px 30px}.art>svg{width:120%;left:-10%}h1{font-size:clamp(38px,5.1vw,56px)}}
+    @media(max-width:680px){.page{display:block;padding:12px;min-height:100svh}.frame{grid-template-columns:1fr;min-height:0;max-width:510px;margin:0 auto}.content{padding:28px 23px 34px;display:contents}.ornament{grid-row:1;margin:24px 24px 17px;width:88px}.ornament svg{width:18px;height:20px}h1{grid-row:2;margin:0 23px;font-size:clamp(35px,8.7vw,51px);line-height:1.01;max-width:none;letter-spacing:-.045em;text-wrap:initial}.intro{grid-row:3;margin:16px 24px 20px;font-size:16px;max-width:400px;line-height:1.45}.art{grid-row:4;min-height:0;height:clamp(185px,52vw,265px);border-left:0;border-top:1px solid #c6b18b21;border-bottom:1px solid #c6b18b21}.art>svg{width:100%;height:155%;left:0;top:-29%}.art::after{box-shadow:inset 0 0 40px #0b18135c;background:none}.features{grid-row:5;margin:16px 24px 0;max-width:none}.features li{font-size:14px;gap:11px;padding:11px 0}.features svg{width:17px;height:17px;flex-basis:17px}.cta{grid-row:6;width:auto;margin:19px 24px 29px;min-height:59px;font-size:18px;padding:14px 18px}.frame::after{bottom:8px;right:8px}}
+    @media(max-width:350px){.page{padding:8px}.ornament{margin-left:18px}h1,.intro,.features,.cta{margin-left:17px;margin-right:17px}h1{font-size:33px}.features li{font-size:13px}.art{height:174px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+  </style>
+  <!-- Meta Pixel: PageView + a separate outbound Telegram click event. -->
+  <script>
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+  n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+  (window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init','4523376597903291');
+  fbq('track','PageView');
+  </script>
+</head>
+<body>
+  <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=4523376597903291&amp;ev=PageView&amp;noscript=1"></noscript>
+  <main class="page">
+    <section class="frame">
+      <div class="content">
+        <div class="ornament" aria-hidden="true"><svg viewBox="0 0 24 26" fill="currentColor"><path d="M12 1C8 7 1 10 1 16a6 6 0 0 0 10 4c-.4 2-1.7 4-3.5 5h9c-1.8-1-3.1-3-3.5-5a6 6 0 0 0 10-4c0-6-7-9-11-15Z"/></svg></div>
+        <h1><span class="question">Играешь в покер?</span><span class="answer">Играй в лучшем покер-руме.</span></h1>
+        <p class="intro">Живые соперники и столы под твой уровень в любое время.</p>
+        <ul class="features">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2M16 4a3 3 0 0 1 0 6m2 4a5 5 0 0 1 3 4v2"/></svg><span>Реальные игроки, никаких ботов</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v6a5 5 0 0 1-10 0V3ZM7 5H3v2a4 4 0 0 0 4 4m10-6h4v2a4 4 0 0 1-4 4M12 14v5m-5 2h10"/></svg><span>Кеш-игры и турниры каждый день</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13v-2a9 9 0 0 1 18 0v2M3 13h2a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-2a2 2 0 0 1 1-2Zm18 0h-2a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-2a2 2 0 0 0-1-2ZM19 19c0 2-2 3-5 3h-2"/></svg><span>Поддержка 24/7</span></li>
+        </ul>
+        <a class="cta" id="play" href="https://t.me/+dm8CamG_BfljODEy"><span>Играть</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+      </div>
+      <div class="art" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" preserveAspectRatio="xMidYMid slice" focusable="false">
+          <defs>
+            <radialGradient id="felt" cx="45%" cy="36%" r="79%"><stop stop-color="#365846"/><stop offset=".65" stop-color="#233e32"/><stop offset="1" stop-color="#10231b"/></radialGradient>
+            <linearGradient id="paper" x2=".8" y2="1"><stop stop-color="#fff9e8"/><stop offset="1" stop-color="#ddd3bb"/></linearGradient>
+            <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9b8159"/><stop offset=".5" stop-color="#4f4131"/><stop offset="1" stop-color="#b39b6a"/></linearGradient>
+            <pattern id="weave" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 1h6M1 0v6" stroke="#fff" opacity=".035" stroke-width=".5"/><path d="M0 4h6M4 0v6" stroke="#000" opacity=".12" stroke-width=".7"/></pattern>
+            <pattern id="back" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M6 0 12 6 6 12 0 6Z" fill="none" stroke="#c8b17e" stroke-width=".65" opacity=".65"/><circle cx="6" cy="6" r="1" fill="#c8b17e"/></pattern>
+            <filter id="shadow" x="-50%" y="-50%" width="200%" height="220%"><feDropShadow dx="1" dy="15" stdDeviation="13" flood-color="#07130c" flood-opacity=".55"/></filter>
+            <filter id="chipshadow" x="-70%" y="-90%" width="240%" height="290%"><feDropShadow dx="3" dy="8" stdDeviation="7" flood-color="#06110d" flood-opacity=".65"/></filter>
+            <g id="spade"><path d="M0-45C-13-25-42-8-42 13a24 24 0 0 0 40 17c-2 13-8 21-16 25h36C10 51 4 43 2 30a24 24 0 0 0 40-17C42-8 13-25 0-45Z"/></g>
+            <g id="heart"><path d="M0 42C-9 30-43 10-43-12c0-27 30-32 43-9 13-23 43-18 43 9C43 10 9 30 0 42Z"/></g>
+            <g id="rankA" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"><path d="M-9 13 0-13 9 13M-6 5H6"/></g>
+            <g id="rankK" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"><path d="M-8-13v26M8-13-8 2 9 13"/></g>
+            <g id="chip">
+              <ellipse cy="9" rx="50" ry="33" fill="currentColor" stroke="#101712" stroke-width="1.4"/>
+              <path d="M-47 9v-8m14 32v-8M0 42v-8m33-1v-8m14-16v-8" stroke="#e6d5ab" stroke-width="7" opacity=".82"/>
+              <ellipse rx="50" ry="33" fill="currentColor" stroke="#14231b" stroke-width="1.5"/>
+              <ellipse rx="44" ry="29" fill="none" stroke="#f0e4c3" stroke-width="7" stroke-dasharray="13 14"/>
+              <ellipse rx="35" ry="23" fill="none" stroke="#f0e4c3" stroke-width="1.2" opacity=".88"/>
+              <ellipse rx="29" ry="19" fill="none" stroke="#f0e4c3" stroke-width=".7" opacity=".5"/>
+              <use href="#spade" fill="#f0e4c3" transform="translate(0,-1) scale(.17,.13)"/>
+            </g>
+          </defs>
+          <rect width="600" height="760" fill="url(#felt)"/>
+          <rect width="600" height="760" fill="url(#weave)"/>
+          <g transform="rotate(-25 320 380)">
+            <rect x="-124" y="-62" width="948" height="894" rx="450" fill="none" stroke="#101a15" stroke-width="42"/>
+            <rect x="-101" y="-40" width="902" height="848" rx="420" fill="none" stroke="url(#rim)" stroke-width="3"/>
+            <rect x="-88" y="-27" width="876" height="822" rx="410" fill="none" stroke="#b5a176" stroke-opacity=".6" stroke-width="1"/>
+            <rect x="-60" y="1" width="820" height="766" rx="380" fill="none" stroke="#d1bc89" stroke-opacity=".25" stroke-width="1.5"/>
+          </g>
+          <g opacity=".16" fill="none" stroke="#e7d3a0"><circle cx="307" cy="376" r="211" stroke-width="1" stroke-dasharray="2 7"/><circle cx="307" cy="376" r="199" stroke-width=".8"/><path d="M307 145v25m0 412v25M75 376h25m414 0h25"/></g>
+          <g transform="translate(383 201) rotate(24)" filter="url(#shadow)">
+            <rect x="-88" y="-129" width="176" height="258" rx="12" fill="#d9d1bd" stroke="#f5ebd5" stroke-width="1.5"/>
+            <rect x="-80" y="-121" width="160" height="242" rx="7" fill="#244035" stroke="#ab9360" stroke-width="1.2"/>
+            <rect x="-74" y="-115" width="148" height="230" rx="5" fill="url(#back)"/>
+            <rect x="-65" y="-106" width="130" height="212" rx="4" fill="none" stroke="#d7bf8a" stroke-width="1.2"/>
+            <path d="M0-57 44 0 0 57-44 0Z" fill="#233d33" stroke="#cdb47f" stroke-width="1.5"/><use href="#spade" fill="#d6bd86" transform="scale(.47)"/>
+          </g>
+          <g transform="translate(199 365) rotate(-19)" filter="url(#shadow)">
+            <rect x="-102" y="-153" width="204" height="306" rx="12" fill="url(#paper)" stroke="#fcf5e5" stroke-width="1.5"/>
+            <rect x="-94" y="-145" width="188" height="290" rx="8" fill="none" stroke="#b4a78b" stroke-opacity=".65" stroke-width=".8"/>
+            <g color="#a33a34" fill="#a33a34"><use href="#rankK" transform="translate(-75,-121)"/><use href="#heart" transform="translate(-75,-95) scale(.2)"/><g transform="rotate(180)"><use href="#rankK" transform="translate(-75,-121)"/><use href="#heart" transform="translate(-75,-95) scale(.2)"/></g><use href="#heart" transform="translate(0,0) scale(1.04)"/></g>
+            <path d="M0-72 59 0 0 72-59 0Z" fill="none" stroke="#a33a34" stroke-width=".7" opacity=".5"/>
+          </g>
+          <g transform="translate(340 359) rotate(13)" filter="url(#shadow)">
+            <rect x="-107" y="-158" width="214" height="316" rx="13" fill="url(#paper)" stroke="#fcf5e5" stroke-width="1.5"/>
+            <rect x="-99" y="-150" width="198" height="300" rx="8" fill="none" stroke="#b4a78b" stroke-opacity=".7" stroke-width=".8"/>
+            <g color="#172b23" fill="#172b23"><use href="#rankA" transform="translate(-78,-124)"/><use href="#spade" transform="translate(-78,-99) scale(.2)"/><g transform="rotate(180)"><use href="#rankA" transform="translate(-78,-124)"/><use href="#spade" transform="translate(-78,-99) scale(.2)"/></g><use href="#spade" transform="translate(0,-8) scale(1.13)"/></g>
+            <circle r="66" fill="none" stroke="#867b65" stroke-width=".7" stroke-dasharray="1 4"/><path d="M-62 0h-11M62 0h11M0-66v-10M0 66v10" stroke="#867b65" stroke-width=".8"/>
+          </g>
+          <g filter="url(#chipshadow)">
+            <g transform="translate(101 529) rotate(-17) scale(.95)" color="#303b35"><use href="#chip" y="24"/><use href="#chip" y="12"/><use href="#chip"/></g>
+            <g transform="translate(463 514) rotate(18) scale(1.02)" color="#923b35"><use href="#chip" y="37"/><use href="#chip" y="25"/><use href="#chip" y="13"/><use href="#chip"/></g>
+            <g transform="translate(400 583) rotate(-12) scale(.92)" color="#b89a60"><use href="#chip" y="13"/><use href="#chip"/></g>
+            <g transform="translate(518 591) rotate(22) scale(.78)" color="#283d36"><use href="#chip"/></g>
+            <g transform="translate(145 605) rotate(14) scale(.74)" color="#a14338"><use href="#chip"/></g>
+          </g>
+          <g fill="#d0ba85" opacity=".65"><path d="m302 672 4 6-4 6-4-6Z"/><path d="M239 678h49v.7h-49zm77 0h49v.7h-49z"/></g>
+        </svg>
+      </div>
+    </section>
+  </main>
+  <script>
+    document.getElementById('play').addEventListener('click',function(){
+      if(typeof window.fbq==='function')window.fbq('trackCustom','TelegramClick');
+    });
+  </script>
+</body>
+</html>
